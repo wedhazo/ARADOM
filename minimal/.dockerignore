@@ -1,0 +1,4 @@
+.env
+admins.json
+__pycache__/
+*.pyc

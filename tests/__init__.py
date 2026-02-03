@@ -1,0 +1,1 @@
+"""Aradom Bot test suite."""

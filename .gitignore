@@ -1,0 +1,6 @@
+.env
+minimal/.env
+minimal/admins.json
+minimal/aradom.db
+__pycache__/
+*.pyc
